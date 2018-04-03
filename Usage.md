@@ -1,5 +1,5 @@
 
-### ### **Access and Manage multiple account **
+### **Access and Manage multiple account **
 
 You can access the keybox application and connect the respective accounts aws instances using the web frontend Open browser to https://<server_ip>
 
@@ -25,7 +25,7 @@ Once a account is active The other users can connect to the same container from 
 
 login to keybox with the credentials
 
-**### Adding EC2 instances to keybox and connecting it**
+### **Adding EC2 instances to keybox and connecting it**
 
  **Image**
 

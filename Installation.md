@@ -91,7 +91,7 @@ commit all your changes to create a sshbox base docker image
 
 #docker commit <container_id> sshbox:base
 
-**## Part II - Create sshbox docker image for accounts**
+## Part II - Create sshbox docker image for accounts
 
 Now we have a base docker image created for sshbox, with this we have to create images for individual accounts (keypairs) by binding the keypair for each account into the sshbox:base docker image.
 

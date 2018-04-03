@@ -12,12 +12,12 @@
 1. Binding the keypairs
 2. Create keybox docker image for each accounts
 
-### **Prerequisites**
+## **Prerequisites**
 
 1. docker - install docker 
 2. django - install django 
 
-### Part I - Create the sshbox base docker image
+## Part I - Create the sshbox base docker image
 
 **1.Installing keybox application in a docker image**
 
@@ -34,3 +34,7 @@
 * tar xvf keybox-jetty-v2.90_02.tar.gz
 * cd KeyBox-jetty/
 * ./startKeyBox.sh
+
+2. Access the keybox docker image
+Open browser to https://<server_ip>:8000
+![](/data/CK/owncloud/CK-SA_Team/sshkeybox/screen_shots)

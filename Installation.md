@@ -21,16 +21,16 @@
 
 **1.Installing keybox application in a docker image**
 
-#FROM Ubuntu 16.04
-#docker run -it -d -p 8000:8443 ubuntu
-#apt-get update
-#apt-get upgrade -y
-#apt-get install openjdk-8-jre-headless -y
-#apt-get install wget -y
-#apt-get install -y vim
-#apt-get install -y net-tools
-#cd /opt
-#wget https://github.com/skavanagh/KeyBox/releases/download/v2.90.02/keybox-jetty-v2.90_02.tar.gz
-#tar xvf keybox-jetty-v2.90_02.tar.gz
-#cd KeyBox-jetty/
-#./startKeyBox.sh
+* FROM Ubuntu 16.04
+* docker run -it -d -p 8000:8443 ubuntu
+* apt-get update
+* apt-get upgrade -y
+* apt-get install openjdk-8-jre-headless -y
+* apt-get install wget -y
+* apt-get install -y vim
+* apt-get install -y net-tools
+* cd /opt
+* wget https://github.com/skavanagh/KeyBox/releases/download/v2.90.02/keybox-jetty-v2.90_02.tar.gz
+* tar xvf keybox-jetty-v2.90_02.tar.gz
+* cd KeyBox-jetty/
+* ./startKeyBox.sh

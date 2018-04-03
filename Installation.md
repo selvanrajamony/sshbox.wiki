@@ -39,7 +39,7 @@
 
 Open browser to https://<server_ip>:8000
 
-#Image
+![keybox](https://user-images.githubusercontent.com/29349419/38261712-abd80a4a-3788-11e8-8025-8f54d3c4667b.png)
 
 **3.Login to the application**
 
@@ -50,7 +50,9 @@ password:changeme
 
 set a new password for the keybox application
 
-#Image
+![selection_030](https://user-images.githubusercontent.com/29349419/38261887-3500ef08-3789-11e8-834f-f790d8e9a273.png)
+![selection_031](https://user-images.githubusercontent.com/29349419/38261898-3b3c7018-3789-11e8-985e-8386de9642d1.png)
+![selection_032](https://user-images.githubusercontent.com/29349419/38261902-3d638e44-3789-11e8-8d98-8a60579b9030.png)
 
 optionally if you require multiple user and profiles to access the keybox application create them in the  application
 

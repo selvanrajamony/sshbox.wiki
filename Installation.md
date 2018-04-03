@@ -37,4 +37,4 @@
 
 2. Access the keybox docker image
 Open browser to https://<server_ip>:8000
-![](/data/CK/owncloud/CK-SA_Team/sshkeybox/screen_shots)
+![](/data/CK/owncloud/CK-SA_Team/sshkeybox/screen_shots/keybox.png)
